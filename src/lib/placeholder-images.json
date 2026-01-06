@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "keys",
+      "description": "A set of keys.",
+      "imageUrl": "https://images.unsplash.com/photo-1643804926339-e94f0a655185?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxrZXlzfGVufDB8fHx8MTc2NzcxMjI3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "keys"
+    },
+    {
+      "id": "wallet",
+      "description": "A wallet.",
+      "imageUrl": "https://images.unsplash.com/photo-1614260938313-a7fc1a7ad0d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3YWxsZXR8ZW58MHx8fHwxNzY3NzEyMjc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wallet"
+    },
+    {
+      "id": "phone",
+      "description": "A smartphone.",
+      "imageUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbWFydHBob25lfGVufDB8fHx8MTc2NzY5MzEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone"
+    },
+    {
+      "id": "document",
+      "description": "A document or passport.",
+      "imageUrl": "https://images.unsplash.com/photo-1532995092664-7027dcede29f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYXNzcG9ydHxlbnwwfHx8fDE3Njc3MTIyNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "passport"
+    },
+    {
+      "id": "bag",
+      "description": "A bag or backpack.",
+      "imageUrl": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiYWNrcGFja3xlbnwwfHx8fDE3Njc2ODM3NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack"
+    },
+    {
+      "id": "electronics",
+      "description": "An electronic device.",
+      "imageUrl": "https://images.unsplash.com/photo-1583394838336-acd977736f90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoZWFkcGhvbmVzfGVufDB8fHx8MTc2NzY5Mzk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones"
+    },
+    {
+      "id": "clothing",
+      "description": "An article of clothing.",
+      "imageUrl": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxqYWNrZXR8ZW58MHx8fHwxNzY3NzEyMjc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jacket"
+    },
+    {
+      "id": "other",
+      "description": "A generic item.",
+      "imageUrl": "https://images.unsplash.com/photo-1740249590541-baede809588a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aXRlbXxlbnwwfHx8fDE3Njc3MTIyNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "item"
+    }
+  ]
 }
