@@ -6,11 +6,32 @@ import { Progress } from "@/components/ui/progress";
 import { Skeleton } from "@/components/ui/skeleton";
 import Image from "next/image";
 import { Smile, Frown } from "lucide-react";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 interface MatchResultsProps {
   matches: MatchUploadedImageOutput['matches'] | null;
   isLoading: boolean;
 }
+
+function getImageUrl(match: MatchUploadedImageOutput['matches'][0]) {
+    const category = match.category?.toLowerCase() || 'other';
+    const placeholder = PlaceHolderImages.find(p => p.id.toLowerCase() === category);
+    if (placeholder) {
+      return placeholder.imageUrl;
+    }
+    // Fallback to picsum photo if no category match
+    return `https://picsum.photos/seed/${match.itemId}/600/400`;
+}
+
+function getImageHint(match: MatchUploadedImageOutput['matches'][0]) {
+    const category = match.category?.toLowerCase() || 'other';
+    const placeholder = PlaceHolderImages.find(p => p.id.toLowerCase() === category);
+    if (placeholder) {
+      return placeholder.imageHint;
+    }
+    return 'item';
+}
+
 
 function MatchCardSkeleton() {
   return (
@@ -81,7 +102,7 @@ export function MatchResults({ matches, isLoading }: MatchResultsProps) {
       <h2 className="text-3xl font-bold font-headline mb-6 text-foreground">Top 3 Matches</h2>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {matches.map((match) => (
-          <Card key={match.itemId} className="flex flex-col overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+          <Card key={match.itemId} className="flex flex-col overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300 group">
             <CardHeader>
               <CardTitle>Potential Match</CardTitle>
               <CardDescription className="line-clamp-2">{match.description}</CardDescription>
@@ -89,12 +110,13 @@ export function MatchResults({ matches, isLoading }: MatchResultsProps) {
             <CardContent className="flex-grow">
               <div className="aspect-video relative rounded-lg overflow-hidden">
                 <Image
-                  src={`https://picsum.photos/seed/${match.itemId}/600/400`}
+                  src={getImageUrl(match)}
                   alt={match.description}
                   fill
                   style={{objectFit: 'cover'}}
-                  data-ai-hint="item"
+                  data-ai-hint={getImageHint(match)}
                   className="transition-transform duration-300 group-hover:scale-105"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
               </div>
             </CardContent>

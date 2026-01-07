@@ -26,6 +26,7 @@ const MatchedItemSchema = z.object({
   itemId: z.string().describe('The ID of the matched item.'),
   confidence: z.number().describe('The confidence score of the match (0-1).'),
   description: z.string().describe('A summarized description of the item based on image and metadata.'),
+  category: z.string().describe('The category of the matched item.'),
 });
 
 const MatchUploadedImageOutputSchema = z.object({
@@ -49,13 +50,13 @@ You will be provided with an image of a lost item, its category, and the locatio
 Your task is to compare the uploaded image with existing items in the database (represented by their descriptions) and find the top 3 most relevant matches.
 Even if the images have slight differences, use your reasoning ability to assess which items are related.
 
-For each match, provide the item ID, a confidence score (0-1), and a summarized description of the item based on the image and metadata.
+For each match, provide the item ID, a confidence score (0-1), a summarized description of the item, and the item's category. The category should be one of the following: Keys, Wallet, Phone, Documents, Bag, Electronics, Clothing, Other.
 
 Uploaded Image: {{media url=photoDataUri}}
 Category: {{{category}}}
 Location: {{{location}}}
 
-Output the results as a JSON array of the top 3 matches, including their item IDs, confidence scores, and descriptions.
+Output the results as a JSON array of the top 3 matches, including their item IDs, confidence scores, descriptions, and categories.
 `,
 });
 
