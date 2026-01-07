@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster"
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'FindSpot',
+  title: 'FindEm',
   description: 'AI visual matching for lost and found items.',
 };
 
